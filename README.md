@@ -1,5 +1,5 @@
 <!-- Encabezado elegante -->
-<h1 align="center">👋 Hi there, I'm Juan David Ochoa Pinilla</h1>
+<h1 align="center">Juan David Ochoa Pinilla</h1>
 <h3 align="center">Systems and Computer Engineering Student | Backend Development & Data Analysis</h3>
 
 ---
